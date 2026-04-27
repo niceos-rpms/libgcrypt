@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libgcrypt-1.11.1.tar.bz2",
+      "gost12": "97db5d0d2368196499567ccbc44eff37ce6d40d8ab137af92bfd1b2d3beaffab",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libgcrypt-1.11.1.tar.bz2",
+      "remote_url": "https://www.gnupg.org/ftp/gcrypt/libgcrypt/libgcrypt-1.11.1.tar.bz2",
+      "sha256": "24e91c9123a46c54e8371f3a3a2502f1198f2893fbfbf59af95bc1c21499b00e",
+      "size": 4233557,
+      "token": "https://www.gnupg.org/ftp/gcrypt/libgcrypt/libgcrypt-1.11.1.tar.bz2",
+      "wanted": "libgcrypt-1.11.1.tar.bz2"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libgcrypt",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.11.1-1",
+    "name": "libgcrypt",
+    "release": "1",
+    "version": "1.11.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libgcrypt.spec",
+    "gost12": "621fd96219d20127ad3f1ceb03d4d98e70a6344c67fe262b71687efb87031694",
+    "preprocessed_sha256": "525a6cf27f12faa866565df0ac25c7bbf15f7cd66f1619ba90985e11fc5893a3",
+    "sha256": "d19525cca13d990b68af9389bd6addaa1fe896aa0c4ee0d191a6f7478486d8b9"
+  }
+}

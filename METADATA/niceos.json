@@ -1,0 +1,103 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libgcrypt:libgcrypt:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "libgpg-error-devel",
+      "make"
+    ],
+    "Requires": [
+      "glibc",
+      "libgcrypt = 1.11.1-1",
+      "libgpg-error",
+      "libgpg-error-devel"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libgcrypt@1.11.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "3a32b7b52ecb8e7bad44802d0c0fcedb8119e7aeb716df7fa91bb55263f47d91",
+  "metadata_format": 2,
+  "package_dir": "libgcrypt",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libgcrypt.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libgcrypt-1.11.1.tar.bz2",
+        "gost12": "97db5d0d2368196499567ccbc44eff37ce6d40d8ab137af92bfd1b2d3beaffab",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libgcrypt-1.11.1.tar.bz2",
+        "remote_url": "https://www.gnupg.org/ftp/gcrypt/libgcrypt/libgcrypt-1.11.1.tar.bz2",
+        "sha256": "24e91c9123a46c54e8371f3a3a2502f1198f2893fbfbf59af95bc1c21499b00e",
+        "size": 4233557,
+        "token": "https://www.gnupg.org/ftp/gcrypt/libgcrypt/libgcrypt-1.11.1.tar.bz2",
+        "wanted": "libgcrypt-1.11.1.tar.bz2"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.11.1-1",
+    "gost12": "621fd96219d20127ad3f1ceb03d4d98e70a6344c67fe262b71687efb87031694",
+    "license": "LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT",
+    "name_tag": "libgcrypt",
+    "preprocessed_sha256": "525a6cf27f12faa866565df0ac25c7bbf15f7cd66f1619ba90985e11fc5893a3",
+    "release": "1",
+    "sha256": "d19525cca13d990b68af9389bd6addaa1fe896aa0c4ee0d191a6f7478486d8b9",
+    "summary": "General purpose cryptographic library",
+    "url": "http://www.gnu.org/software/libgcrypt",
+    "version": "1.11.1"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "www.gnu.org",
+      "www.gnupg.org"
+    ]
+  }
+}

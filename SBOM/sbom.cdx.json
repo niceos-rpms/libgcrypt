@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.gnu.org/software/libgcrypt"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT"
+          }
+        }
+      ],
+      "name": "libgcrypt",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libgcrypt"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.11.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "d19525cca13d990b68af9389bd6addaa1fe896aa0c4ee0d191a6f7478486d8b9"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "3a32b7b52ecb8e7bad44802d0c0fcedb8119e7aeb716df7fa91bb55263f47d91"
+        }
+      ],
+      "purl": "pkg:rpm/libgcrypt@1.11.1-1",
+      "type": "library",
+      "version": "1.11.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "24e91c9123a46c54e8371f3a3a2502f1198f2893fbfbf59af95bc1c21499b00e"
+        }
+      ],
+      "name": "libgcrypt-1.11.1.tar.bz2",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.gnupg.org/ftp/gcrypt/libgcrypt/libgcrypt-1.11.1.tar.bz2"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libgcrypt-1.11.1.tar.bz2"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.gnu.org/software/libgcrypt"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later AND GPL-2.0-or-later AND MIT"
+          }
+        }
+      ],
+      "name": "libgcrypt",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libgcrypt"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.11.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "d19525cca13d990b68af9389bd6addaa1fe896aa0c4ee0d191a6f7478486d8b9"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "3a32b7b52ecb8e7bad44802d0c0fcedb8119e7aeb716df7fa91bb55263f47d91"
+        }
+      ],
+      "purl": "pkg:rpm/libgcrypt@1.11.1-1",
+      "type": "library",
+      "version": "1.11.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
